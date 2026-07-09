@@ -1,0 +1,137 @@
+/* إعادة تهيئة الخطوط والأبعاد الأساسية */
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@450;500;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Tajawal', sans-serif;
+}
+
+body {
+    background-color: #f4f7fc;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 750px;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+header h1 {
+    color: #1d4ed8; /* اللون الأزرق الملكي المميز */
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #666;
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+/* صندوق سحب وإفلات الملف */
+.drop-zone {
+    border: 2px dashed #1d4ed8;
+    padding: 40px 20px;
+    border-radius: 12px;
+    background-color: #eff6ff;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.drop-zone:hover {
+    background-color: #dbeafe;
+}
+
+.drop-zone__prompt {
+    color: #1e40af;
+    font-weight: 500;
+}
+
+.drop-zone__input {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+}
+
+/* الأزرار الاحترافية */
+.btn {
+    background-color: #1d4ed8;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+    width: 100%;
+}
+
+.btn:hover {
+    background-color: #1e40af;
+}
+
+.btn-clean {
+    background-color: #059669; /* اللون الأخضر للتنظيف بنجاح */
+    margin-top: 20px;
+}
+
+.btn-clean:hover {
+    background-color: #047857;
+}
+
+/* كرت عرض النتائج بعد التحليل */
+.results-card {
+    margin-top: 35px;
+    padding-top: 25px;
+    border-top: 2px solid #e5e7eb;
+    text-align: right;
+}
+
+.results-card h3 {
+    margin-bottom: 15px;
+    color: #1f2937;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.stat-box {
+    background: #f3f4f6;
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: 500;
+    border-right: 4px solid #9ca3af;
+}
+
+.stat-box.warning {
+    background: #fff7ed;
+    border-right-color: #ea580c; /* لون برتقالي للتنبيه بالأخطاء والتكرار */
+    color: #c2410c;
+}
+
+/* فئة لإخفاء العناصر قبل رفع الملف */
+.hidden {
+    display: none;
+}
